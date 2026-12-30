@@ -1,10 +1,6 @@
 import os
 
-LINE = (
-    "I saw you waving at 7:42, but I was 11 minutes late with 63 people "
-    "aboard and a man eating tuna by the door, so I took your wave as a "
-    "good-luck send-off instead of a stop request."
-)
+LINE = "I saw you waving at 7:42, but I was 11 minutes late with 63 people aboard and a man eating tuna by the door, so I took your wave as a good-luck send-off instead of a stop request."
 
 
 def main():
